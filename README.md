@@ -1,6 +1,8 @@
 # KhofiBackend
 
-A practical backend engineering lab focused on building, testing, optimizing, and securing production-minded Python and Django applications.
+My backend engineering lab for testing, optimizing, and hardening Python and
+Django systems beyond basic CRUD.
+This repository documents my work as a Python/Django developer. Rather than saving copied tutorials, each topic is built around working code, repeatable experiments, tests, measurements, and clear technical notes.
 
 This repository documents my progression as a Python/Django backend developer. It is intended to be more than a collection of copied tutorials: each topic should produce working code, repeatable experiments, tests, measurements, and clear technical notes.
 
@@ -52,10 +54,6 @@ For each topic, I aim to:
 ## Current status
 
 This is an evolving learning and engineering repository. Some directories are intentionally empty while the corresponding labs are planned. A topic should only be considered completed when its implementation, tests, and notes are present.
-
-## Guiding principle
-
-**Understand it. Implement it. Test it. Measure it. Document it.**
 
 ---
 
